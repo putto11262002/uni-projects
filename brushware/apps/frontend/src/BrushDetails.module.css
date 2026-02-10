@@ -1,0 +1,45 @@
+/* BrushDetails.module.css */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  word-wrap: break-word;
+
+}
+
+.modal_content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  width: 80%;
+  max-width: 400px;
+  word-wrap: break-word;
+
+}
+
+.close {
+  float: right;
+}
+
+.submit {
+  float: left;
+}
+
+.comment {
+  max-width: 333px;
+  padding-left: 12px;
+  padding-bottom: 12px;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  
+}
+
+.table {
+  /* overflow: auto; */
+}

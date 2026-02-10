@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+
+    #root {
+        @apply w-screen min-h-screen
+    }
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+@layer components {
+
+  .btn-primary {
+    @apply text-blue-50
+  }
+
+  .btn-md {
+    @apply  min-h-[2.8em] h-[2.8em]
+  }
+
+}
+
+@layer utilities {
+
+
+}
+

@@ -1,0 +1,13 @@
+# ignore generated artefacts
+bin/*.class
+doc
+out/
+# Ignore VSCode settings
+.vscode/settings.json
+
+# Ignore intellij native files
+.idea
+*.iml
+
+# directory for test images
+assets

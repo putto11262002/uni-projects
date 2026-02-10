@@ -1,0 +1,510 @@
+cBook-Pro-2 backend % npx eslint .
+
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/adminServer.js
+  8:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/app.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/config.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/db.js
+  16:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/auth.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/authFields.js
+  26:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/brushModel.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/customer.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/guest.js
+  2:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/guestModel.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/order.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/specification.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/staff.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/auth.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/authFields.js
+  26:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/brushModel.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/customer.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/guestModel.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/order.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/specification.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/staff.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/dtos/api-response.js
+  4:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/dtos/error-response.js
+  3:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/dtos/paginated-data.js
+  4:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/handlers/error-handler.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/index.js
+  8:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/middlewares/auth-middleware.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/middlewares/jwt-middleware.js
+  13:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/passport.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/auth-route.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/auth.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/brushRoutes.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/customer-route.js
+  14:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/get-user-type.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/getUser.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/guest.js
+  14:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/index.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/login.js
+  1:1  error  Parsing error: The keyword 'import' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/mock-protected-route.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/mock-signup-route.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/order-route.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/signup.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/specification-route.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/staff-admin-route.js
+  16:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/schema/auth-schema.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/schema/auth.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/server.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/swagger-specs.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/auth-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/invalid-argument-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/unauthenticated-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/unauthorized-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/validation-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+zoe@Zoes-MacBook-Pro-2 backend % npx eslint .
+
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/adminServer.js
+  8:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/app.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/config.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/db.js
+  16:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/auth.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/authFields.js
+  26:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/brushModel.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/customer.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/guest.js
+  2:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/guestModel.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/order.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/specification.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/staff.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/auth.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/authFields.js
+  26:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/brushModel.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/customer.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/guestModel.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/order.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/specification.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/staff.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/dtos/api-response.js
+  4:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/dtos/error-response.js
+  3:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/dtos/paginated-data.js
+  4:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/handlers/error-handler.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/index.js
+  8:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/middlewares/auth-middleware.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/middlewares/jwt-middleware.js
+  13:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/passport.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/auth-route.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/auth.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/brushRoutes.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/customer-route.js
+  14:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/get-user-type.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/getUser.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/guest.js
+  14:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/index.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/login.js
+  1:1  error  Parsing error: The keyword 'import' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/mock-protected-route.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/mock-signup-route.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/order-route.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/signup.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/specification-route.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/staff-admin-route.js
+  16:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/schema/auth-schema.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/schema/auth.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/server.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/swagger-specs.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/auth-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/invalid-argument-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/unauthenticated-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/unauthorized-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/validation-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/jwt-util.js
+  16:1  error  Parsing error: The keyword 'const' is reserved
+zoe@Zoes-MacBook-Pro-2 backend % npx eslint .
+
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/adminServer.js
+  8:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/app.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/config.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/db.js
+  16:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/auth.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/authFields.js
+  26:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/brushModel.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/customer.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/guest.js
+  2:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/guestModel.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/order.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/specification.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domain/staff.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/auth.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/authFields.js
+  26:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/brushModel.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/customer.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/guestModel.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/order.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/specification.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/domains/staff.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/dtos/api-response.js
+  4:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/dtos/error-response.js
+  3:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/dtos/paginated-data.js
+  4:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/handlers/error-handler.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/index.js
+  8:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/middlewares/auth-middleware.js
+  7:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/middlewares/jwt-middleware.js
+  13:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/passport.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/auth-route.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/auth.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/brushRoutes.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/customer-route.js
+  14:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/get-user-type.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/getUser.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/guest.js
+  14:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/index.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/login.js
+  1:1  error  Parsing error: The keyword 'import' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/mock-protected-route.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/mock-signup-route.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/order-route.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/signup.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/specification-route.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/routes/staff-admin-route.js
+  16:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/schema/auth-schema.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/schema/auth.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/server.js
+  15:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/swagger-specs.js
+  6:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/auth-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/invalid-argument-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/unauthenticated-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/unauthorized-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/exceptions/validation-exception.js
+  3:1  error  Parsing error: The keyword 'class' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/jwt-util.js
+  16:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/utils/jwt.js
+  16:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/validatiors/base-brush.js
+  4:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/validatiors/order.js
+  4:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/validatiors/paginated-query.js
+  4:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/validatiors/specification.js
+  4:1  error  Parsing error: The keyword 'const' is reserved
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/backend/dist/validatiors/staff.js
+  4:1  error  Parsing error: The keyword 'const' is reserved
+
+✖ 60 problems (60 errors, 0 warnings)

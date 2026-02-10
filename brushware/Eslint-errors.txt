@@ -1,0 +1,283 @@
+Warning: React version not specified in eslint-plugin-react settings. See https://github.com/jsx-eslint/eslint-plugin-react#configuration .
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/App.tsx
+   2:27  error  'Router' is defined but never used        @typescript-eslint/no-unused-vars
+  50:10  error  Unnecessary semicolon                     no-extra-semi
+  58:18  error  'refreshToken' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/BrushSelect.tsx
+  72:22  error  'props' is defined but never used                     @typescript-eslint/no-unused-vars
+  74:10  error  'selectedBrushID' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/BrushSelection.tsx
+  40:25  error  Unexpected empty object pattern             no-empty-pattern
+  46:21  error  'state' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/CustomerDash.tsx
+   3:27  error  'useEffect' is defined but never used                  @typescript-eslint/no-unused-vars
+   5:8   error  'Logo' is defined but never used                       @typescript-eslint/no-unused-vars
+   7:10  error  'ArrowClockwise' is defined but never used             @typescript-eslint/no-unused-vars
+   8:8   error  'Loader' is defined but never used                     @typescript-eslint/no-unused-vars
+  12:9   error  'navigate' is assigned a value but never used          @typescript-eslint/no-unused-vars
+  14:11  error  'isLoggedIn' is assigned a value but never used        @typescript-eslint/no-unused-vars
+  14:23  error  'init' is assigned a value but never used              @typescript-eslint/no-unused-vars
+  17:10  error  'selectedBrush' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  17:25  error  'setSelectedBrush' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/EducateCustomers.tsx
+  1:17  error  'useState' is defined but never used           @typescript-eslint/no-unused-vars
+  1:27  error  'useEffect' is defined but never used          @typescript-eslint/no-unused-vars
+  2:10  error  'Link' is defined but never used               @typescript-eslint/no-unused-vars
+  4:8   error  'logo' is defined but never used               @typescript-eslint/no-unused-vars
+  9:11  error  'navigate' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/FormPage.tsx
+   2:10  error  'Link' is defined but never used                   @typescript-eslint/no-unused-vars
+   7:21  error  'setBrushType' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  17:10  error  'state' is assigned a value but never used         @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/FormPageMetalBrush.tsx
+   1:10  error  'FormActionType' is defined but never used     @typescript-eslint/no-unused-vars
+   2:17  error  'useState' is defined but never used           @typescript-eslint/no-unused-vars
+   3:10  error  'Link' is defined but never used               @typescript-eslint/no-unused-vars
+   3:16  error  'useLocation' is defined but never used        @typescript-eslint/no-unused-vars
+  45:18  error  'dispatch' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/FormPagePlasticRollerBrush.tsx
+    2:8   error  'styles' is defined but never used                  @typescript-eslint/no-unused-vars
+    5:8   error  'RoundDrive' is defined but never used              @typescript-eslint/no-unused-vars
+    6:8   error  'SquareDrive' is defined but never used             @typescript-eslint/no-unused-vars
+    7:8   error  'DriveCentres' is defined but never used            @typescript-eslint/no-unused-vars
+   10:8   error  'TrimFlat' is defined but never used                @typescript-eslint/no-unused-vars
+   68:10  error  'selectedBrush' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  108:31  error  Unexpected any. Specify a different type            @typescript-eslint/no-explicit-any
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/FormPageRollerBrush.tsx
+  118:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/FormPageStripBrush.tsx
+   85:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  103:5   error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  104:7   error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  105:9   error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  106:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  107:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  111:9   error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  112:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  116:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  117:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  119:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  123:19  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  124:21  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  125:23  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  131:23  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  133:21  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  134:23  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  140:23  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  146:44  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  149:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  150:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  157:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  158:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  165:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  166:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  173:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  174:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  181:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  182:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  189:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  190:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  191:17  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  198:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  199:17  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  200:19  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  203:17  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  204:19  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  207:17  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  208:19  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  213:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  214:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  217:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  218:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  221:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  222:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  225:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  226:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  229:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  230:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  256:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  257:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  263:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  264:15  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/FormPageTubeBrush.tsx
+   73:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   94:5   error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+   95:7   error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+   96:9   error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+   97:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+   98:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  102:9   error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  106:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  107:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  108:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  114:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  115:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  121:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  122:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  129:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  130:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  137:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  138:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  145:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  146:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  171:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  172:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  186:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  187:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  202:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  203:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  211:11  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+  212:13  error  'React' must be in scope when using JSX   react/react-in-jsx-scope
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/HomePage.tsx
+  1:17  error  'useEffect' is defined but never used          @typescript-eslint/no-unused-vars
+  2:8   error  'styles' is defined but never used             @typescript-eslint/no-unused-vars
+  4:8   error  'Logo' is defined but never used               @typescript-eslint/no-unused-vars
+  6:10  error  'ArrowClockwise' is defined but never used     @typescript-eslint/no-unused-vars
+  9:9   error  'navigate' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/Login.tsx
+   1:27  error  'useEffect' is defined but never used                    @typescript-eslint/no-unused-vars
+  16:10  error  'role' is assigned a value but never used                @typescript-eslint/no-unused-vars
+  16:16  error  'setRole' is assigned a value but never used             @typescript-eslint/no-unused-vars
+  77:13  error  'errorMessage' is never reassigned. Use 'const' instead  prefer-const
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/OrderConfirmation.tsx
+  3:10  error  'Link' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/SignUp.tsx
+   53:13  error  'errorMessage' is never reassigned. Use 'const' instead  prefer-const
+   69:9   error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   70:9   error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   73:11  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   79:11  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   80:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   81:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   83:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   84:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   86:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   87:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   90:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   91:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   93:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   94:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   96:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   97:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   99:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  100:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  102:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  103:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  105:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  106:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  108:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  109:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  111:12  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  112:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/components/BrushSelectOption.tsx
+  11:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/components/Footer.tsx
+  17:15  error  Unknown property 'stroke-linecap' found, use 'strokeLinecap' instead    react/no-unknown-property
+  18:15  error  Unknown property 'stroke-linejoin' found, use 'strokeLinejoin' instead  react/no-unknown-property
+  19:15  error  Unknown property 'stroke-width' found, use 'strokeWidth' instead        react/no-unknown-property
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/components/Loader.tsx
+  4:18  error  'className' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/components/NavBar.tsx
+  15:13  error  'data' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  22:5   error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  23:7   error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  24:8   error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  25:8   error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  32:7   error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  33:9   error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  35:13  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  36:15  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  52:31  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  53:11  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  54:11  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  62:7   error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  63:11  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  67:13  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  75:15  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  79:11  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  83:13  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  84:15  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  87:13  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  88:15  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+  94:11  error  'React' must be in scope when using JSX    react/react-in-jsx-scope
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/components/PrimaryLayout.tsx
+  3:8  error  'Footer' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/components/Select.tsx
+  7:20  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/contexts/AppContextProvider.tsx
+  5:12  error  'React' must be in scope when using JSX  react/react-in-jsx-scope
+  6:5   error  'React' must be in scope when using JSX  react/react-in-jsx-scope
+  7:8   error  'React' must be in scope when using JSX  react/react-in-jsx-scope
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/contexts/AuthContext.tsx
+  9:10  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/contexts/BrushFormContext.tsx
+  12:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/continueGuest.tsx
+   48:13  error  'errorMessage' is never reassigned. Use 'const' instead  prefer-const
+   62:5   error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   63:7   error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   64:9   error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   68:11  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   74:9   error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   77:11  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   78:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   79:15  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   85:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   86:15  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   92:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   93:15  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+   99:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  100:15  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  107:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  108:15  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  115:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  116:15  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  122:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  123:15  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  129:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  130:15  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  137:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+  138:13  error  'React' must be in scope when using JSX                  react/react-in-jsx-scope
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/images/index.d.ts
+  2:18  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/myOrder.tsx
+   2:10  error  'Route' is defined but never used              @typescript-eslint/no-unused-vars
+   2:30  error  'Link' is defined but never used               @typescript-eslint/no-unused-vars
+  15:11  error  'navigate' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  77:2   error  Unnecessary semicolon                          no-extra-semi
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/types/auth.ts
+  3:17  error  Don't use `String` as a type. Use string instead  @typescript-eslint/ban-types
+
+/Users/zoe/Desktop/Uni-Stuff/INFO301-Prokect/Brushware-Project/apps/frontend/src/types/specification.ts
+  4:2  error  Unnecessary semicolon  no-extra-semi
+
+✖ 221 problems (221 errors, 0 warnings)
+  10 errors and 0 warnings potentially fixable with the `--fix` option.

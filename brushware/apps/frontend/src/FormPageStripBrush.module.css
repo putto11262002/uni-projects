@@ -1,0 +1,127 @@
+/* FormPageMetalBrush.module.css*/
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+.container {
+    font-family: 'Varela Round', sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #f6f6f6;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* display: flex; */
+}
+
+.container2 {
+    width: 50%;
+    float: left;
+    padding: 40px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* padding-left: 30%; */
+    /* font-size: 10px; */
+}
+
+.title {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: white;
+    background-color: #3498db;
+    padding: 20px 0;
+    border-radius: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.formGroup {
+    margin-bottom: 25px;
+}
+
+.label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.radioGroup {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.radioLabel {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    color: #333;
+}
+
+.checkboxInput {
+    margin-right: 8px;
+}
+
+.submitButton {
+    background-color: #3498db;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.submitButton:hover {
+    background-color: #2980b9;
+}
+
+.link {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 16px;
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.link:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+p {
+    font-size: 14px;
+}
+
+li {
+    display: inline-block;
+}
+
+img {  
+    max-width: 100%;  
+    height: auto;  
+    }  

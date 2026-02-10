@@ -1,0 +1,41 @@
+pipeline {
+
+    agent any
+
+    // tools {
+    //     nodejs 'NodeJS 20'
+    // }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                // Checkout your code from a version control system (e.g., Git)
+                checkout scm
+            }
+        }
+
+         stage('Deploy') {
+            environment {
+                API_BASE_URL = 'https://nzbrush.putdevs.com/api'
+                ALLOWED_ORIGINS = 'https://www.nzbrush.putdevs.com,https://nzbrush.putdevs.com'
+                SMTP_PORT = credentials('SMTP_PORT')
+                SMTP_HOST = credentials('SMTP_HOST')
+                SMTP_USER = credentials('SMTP_USER')
+                SMTP_PASS = credentials('SMTP_PASS')
+            }
+            steps {
+                sh 'docker rm -f nzbrush-db &> /dev/null'
+                sh 'docker rm -f nzbrush-backend &> /dev/null'
+                sh 'docker rm -f nzbrush-frontend &> /dev/null'
+                sh 'docker network rm nzbrush &> /dev/null'
+                
+                sh 'docker compose up -d --build'
+            }
+    }
+        
+    }
+
+   
+
+
+}

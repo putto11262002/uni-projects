@@ -1,0 +1,46 @@
+version: '3.1'
+
+services:
+  backend:
+    build: ./apps/backend
+    container_name: nzbrush-backend
+    ports:
+      - "3001:3001"
+    depends_on:
+      - db
+    restart: always
+    environment:
+      - PORT=3001
+      - MONGO_URI=mongodb://admin:secret@db:27017/nzbrush?authSource=admin
+      - ALLOWED_ORIGINS=${ALLOWED_ORIGINS}
+      - SMTP_HOST=${SMTP_HOST}
+      - SMTP_PORT=${SMTP_PORT}
+      - SMTP_USER=${SMTP_USER}
+      - SMTP_PASS=${SMTP_PASS}
+      - SMTP_SECURE=${SMTP_SECURE}
+    networks:
+      - nzbrush_net
+  db:
+    image: mongo
+    restart: always
+    container_name: nzbrush-db
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: secret
+    networks:
+      - nzbrush_net
+
+  frontend:
+    build: 
+      context: ./apps/frontend
+      args:
+        - API_BASE_URL= ${API_BASE_URL}
+    container_name: nzbrush-frontend
+    depends_on:
+      - backend
+    restart: always
+    ports:
+      - "3000:3000"
+
+networks:
+  nzbrush_net:

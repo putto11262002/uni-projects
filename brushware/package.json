@@ -1,0 +1,26 @@
+{
+  "name": "nzbrush",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "build:frontend": "npm run build --workspace=@nzbrush/frontend",
+    "build:backend": "npm run build --workspace=@nzbrush/backend",
+    "dev:frontend": "npm run start --workspace=@nzbrush/frontend",
+    "dev:backend": "npm run dev --workspace=@nzbrush/backend",
+    "dev:admin": "cd apps/admin && npm start",
+    "dev": "concurrently -n backend,frontend,admin, -c cyan,green,yellow \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:admin\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "workspaces": [
+    "apps/*"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "file-loader": "^6.2.0"
+  },
+  "dependencies": {
+  }
+}

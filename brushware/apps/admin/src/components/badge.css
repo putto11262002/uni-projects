@@ -1,0 +1,20 @@
+/* badge.css */
+.icon-badge-container {
+  display: inline-block;
+  position: relative;
+}
+
+.badge {
+  background-color: red; /* Customize the badge background color */
+  color: white; /* Customize the badge text color */
+  border-radius: 50%; /* Make the badge circular */
+  padding: 6px 4px; /* Adjust the badge padding for a smaller badge */
+  font-size: 8px; /* Customize the font size for a smaller badge */
+  position: absolute;
+  height: 10px; /* Set the width and height to create a circle */
+  top: 0;
+  right: 0;
+  z-index: 1; /* Ensure the badge is above the icon */
+  margin-left: -20px; /* Adjust the negative margin-left value to move it left */
+  right: -6px; /* Adjust the left property to move it left further */
+}

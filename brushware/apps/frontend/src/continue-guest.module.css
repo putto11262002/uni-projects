@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+.container {
+    font-family: 'Varela Round', sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #f6f6f6;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    
+}
+
+.container2 {
+    width: 50%;
+    float: left;
+    padding: 40px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* padding-left: 30%; */
+    /* font-size: 10px; */
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: white;
+  background-color: #3498db;
+  padding: 20px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.leftSection {
+  flex: 1;
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.rightSection {
+  flex: 1;
+  padding-left: 20px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.rightSection h2 {
+  margin-bottom: 10px;
+}
+/* h2 {
+  color: white;
+  background-color: #3498db;
+} */
+
+.inputContainer {
+  margin-bottom: 16px;
+}
+
+.leftSection input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.nextButton {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  align-self: flex-end;
+}
+
+.nextButton:hover {
+  background-color: #258cd1;
+}

@@ -1,0 +1,8 @@
+# ignore binary files
+bin/
+
+# ignore .env
+.env
+
+
+.idea/

@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+@layer base {
+  #root {
+    display: grid;
+    grid-template-rows: min-content auto min-content;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+
+  .btn-primary {
+    @apply text-blue-50
+  }
+
+  .btn-md {
+    @apply  min-h-[2.8em] h-[2.8em]
+  }
+
+}
+
+@layer utilities {
+
+
+}
+
